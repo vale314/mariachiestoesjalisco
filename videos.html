@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <!-- 🔹 Meta básicos -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Videos | Mariachi Esto Es Jalisco</title>
+    <meta
+      name="description"
+      content="Mira nuestras presentaciones y serenatas. Mariachi Esto Es Jalisco en vivo para tu evento."
+    />
+    <meta
+      name="keywords"
+      content="mariachi, videos mariachi, serenata, guadalajara, jalisco, música mexicana"
+    />
+    <meta name="author" content="Mariachi Esto Es Jalisco" />
+
+    <!-- 🔹 Open Graph -->
+    <meta property="og:title" content="Videos — Mariachi Esto Es Jalisco" />
+    <meta
+      property="og:description"
+      content="Presentaciones, serenatas y actuaciones en vivo del Mariachi Esto Es Jalisco."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/img/og-image.jpg" />
+    <meta
+      property="og:url"
+      content="https://mariachiestoesjalisco.com/videos.html"
+    />
+
+    <!-- 🔹 Favicon -->
+    <link rel="icon" href="/img/favicon.png" type="image/png" />
+
+    <!-- 🔹 TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- 🔹 Colores personalizados -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: "#d4af37", // dorado
+              dark: "#0b0b0f",
+              gold: "#fad524",
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- 🔹 Tipografía -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-dark text-white antialiased">
+    <!-- 🔹 NAV / MENÚ con cambio de color al hacer scroll -->
+    <!-- 🔹 NAV / MENÚ con cambio de color al hacer scroll -->
+    <header
+      id="main-header"
+      class="fixed top-0 left-0 right-0 z-50 text-white transition-colors duration-300"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <a href="#inicio" class="flex items-center gap-2">
+          <img
+            src="/public/img/logoBLANCO.png"
+            alt="Logo"
+            class="h-12 w-auto object-contain"
+          />
+        </a>
+
+        <!-- Enlaces escritorio -->
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="index.html" class="hover:opacity-80">Inicio</a>
+          <a href="index.html#nosotros" class="hover:opacity-80"
+            >Quiénes somos</a
+          >
+          <a href="fotos.html" class="hover:opacity-80">Galería</a>
+          <a href="videos.html" class="font-semibold">Videos</a>
+          <a href="index.html#contacto" class="hover:opacity-80">Contacto</a>
+        </nav>
+
+        <!-- Hamburguesa móvil -->
+        <button
+          id="nav-toggle"
+          class="md:hidden p-2"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-7 w-7"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menú móvil (pantalla completa) -->
+      <div
+        id="mobile-nav"
+        class="fixed inset-0 z-[9999] bg-white text-black hidden"
+      >
+        <div
+          class="relative h-16 flex items-center justify-end px-4 border-b border-gray-200"
+        >
+          <button
+            id="close-nav"
+            class="text-gray-400 hover:text-gray-600 transition"
+            aria-label="Cerrar menú"
+          >
+            <!-- X -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-8 w-8"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="max-w-6xl mx-auto px-6">
+          <ul class="divide-y divide-gray-200">
+            <li>
+              <a
+                href="index.html"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#nosotros"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Quiénes somos</a
+              >
+            </li>
+            <li>
+              <a
+                href="fotos.html"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Galería</a
+              >
+            </li>
+            <li>
+              <a
+                href="videos.html"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Videos</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#contacto"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 🔸 Header de página -->
+    <section class="relative">
+      <div class="max-w-6xl mx-auto px-4 py-12 md:py-16">
+        <p class="text-xs md:text-sm tracking-[0.2em] uppercase text-white/60">
+          &nbsp;
+        </p>
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mt-2">
+          Nuestros <span class="text-brand">Videos</span>
+        </h1>
+        <p class="text-white/70 mt-3 max-w-2xl">
+          Presentaciones en vivo, serenatas y momentos especiales. Disfruta la
+          esencia del mariachi tapatío.
+        </p>
+      </div>
+      <div
+        class="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"
+      ></div>
+    </section>
+
+    <!-- 🔸 Grid de videos -->
+    <main class="max-w-6xl mx-auto px-4 py-10 md:py-14">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- 🟨 Card 1 (YouTube) -->
+        <article
+          class="group rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-brand/40 transition"
+        >
+          <div class="relative w-full pt-[56.25%] bg-black">
+            <iframe
+              class="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/VIDEO_ID_1"
+              title="Presentación en vivo #1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <h3 class="font-semibold">Serenata — Tema Clásico</h3>
+            <span class="text-xs text-white/60">3:42</span>
+          </div>
+        </article>
+
+        <!-- 🟨 Card 2 (MP4 local) -->
+        <article
+          class="group rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-brand/40 transition"
+        >
+          <div class="relative w-full pt-[56.25%] bg-black">
+            <video
+              class="absolute inset-0 w-full h-full"
+              controls
+              preload="metadata"
+              poster="/img/posters/video2.jpg"
+            >
+              <source src="/videos/video2.mp4" type="video/mp4" />
+              Tu navegador no soporta la reproducción de video.
+            </video>
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <h3 class="font-semibold">Boda en Guadalajara</h3>
+            <span class="text-xs text-white/60">4:10</span>
+          </div>
+        </article>
+
+        <!-- 🟨 Card 3 (YouTube) -->
+        <article
+          class="group rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-brand/40 transition"
+        >
+          <div class="relative w-full pt-[56.25%] bg-black">
+            <iframe
+              class="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/VIDEO_ID_3"
+              title="Presentación en vivo #2"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <h3 class="font-semibold">Popurrí Ranchero</h3>
+            <span class="text-xs text-white/60">5:05</span>
+          </div>
+        </article>
+
+        <!-- 🟨 Card 4 (YouTube) -->
+        <article
+          class="group rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-brand/40 transition"
+        >
+          <div class="relative w-full pt-[56.25%] bg-black">
+            <iframe
+              class="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/VIDEO_ID_4"
+              title="Presentación en vivo #3"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <h3 class="font-semibold">Mañanitas Especiales</h3>
+            <span class="text-xs text-white/60">2:58</span>
+          </div>
+        </article>
+
+        <!-- 🟨 Card 5 (MP4 local) -->
+        <article
+          class="group rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-brand/40 transition"
+        >
+          <div class="relative w-full pt-[56.25%] bg-black">
+            <video
+              class="absolute inset-0 w-full h-full"
+              controls
+              preload="metadata"
+              poster="/img/posters/video5.jpg"
+            >
+              <source src="/videos/video5.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <h3 class="font-semibold">Quinceaños — Entrada</h3>
+            <span class="text-xs text-white/60">3:21</span>
+          </div>
+        </article>
+
+        <!-- 🟨 Card 6 (YouTube) -->
+        <article
+          class="group rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-brand/40 transition"
+        >
+          <div class="relative w-full pt-[56.25%] bg-black">
+            <iframe
+              class="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/VIDEO_ID_6"
+              title="Presentación en vivo #4"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <h3 class="font-semibold">Fiesta Patronal</h3>
+            <span class="text-xs text-white/60">6:12</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Nota/CTA -->
+      <div class="text-center mt-12">
+        <a
+          href="contacto.html"
+          class="inline-flex items-center gap-2 rounded-full border border-brand/50 px-6 py-3 text-sm font-semibold hover:bg-brand hover:text-black transition"
+        >
+          Reserva tu fecha
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-4 h-4"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M4.5 12h15m0 0-6-6m6 6-6 6"
+            />
+          </svg>
+        </a>
+        <p class="text-white/60 text-sm mt-3">
+          ¿Quieres ver un tema en específico? Escríbenos por WhatsApp y te lo
+          enviamos.
+        </p>
+      </div>
+    </main>
+
+    <!-- 🔹 FOOTER -->
+    <footer class="bg-black border-t border-zinc-900 py-10 md:py-12">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-6">
+          <!-- Izquierda: Copyright -->
+          <div class="flex md:justify-start justify-center">
+            <p class="text-white/70 text-sm md:text-base">
+              <span class="align-middle">©</span> 2025
+              <span class="font-semibold text-white"
+                >Mariachi Esto Es Jalisco</span
+              >
+            </p>
+          </div>
+
+          <!-- Centro: LOGO -->
+          <div class="flex justify-center">
+            <!-- Reemplaza src por tu logo (SVG/PNG). Ajusta alto si lo necesitas -->
+            <a href="/" class="inline-flex items-center">
+              <img
+                src="/public/img/logoDORADO.png"
+                alt="Mariachi Esto Es Jalisco"
+                class="h-[7.6rem] md:h-[6rem] w-auto"
+              />
+            </a>
+          </div>
+
+          <!-- Derecha: Redes -->
+          <div class="flex md:justify-end justify-center gap-5">
+            <!-- Instagram -->
+            <a
+              href="https://instagram.com/tucuenta"
+              target="_blank"
+              rel="noopener"
+              class="group"
+              aria-label="Instagram"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                class="w-6 h-6 text-white/80 transition group-hover:text-[#D4AF37]"
+                fill="currentColor"
+              >
+                <path
+                  d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5Zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5Zm5.25-3a1.25 1.25 0 1 1-1.25 1.25A1.25 1.25 0 0 1 17.25 6.5Z"
+                />
+              </svg>
+            </a>
+
+            <!-- Facebook -->
+            <a
+              href="https://facebook.com/tucuenta"
+              target="_blank"
+              rel="noopener"
+              class="group"
+              aria-label="Facebook"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                class="w-6 h-6 text-white/80 transition group-hover:text-[#D4AF37]"
+                fill="currentColor"
+              >
+                <path
+                  d="M13 22v-8h2.6l.4-3H13V9.1c0-.9.3-1.5 1.6-1.5H16V5.1C15.7 5.1 14.9 5 14 5c-2.4 0-4 1.4-4 4v2.9H7v3h3v8h3z"
+                />
+              </svg>
+            </a>
+
+            <!-- TikTok -->
+            <a
+              href="https://tiktok.com/@tucuenta"
+              target="_blank"
+              rel="noopener"
+              class="group"
+              aria-label="TikTok"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                class="w-6 h-6 text-white/80 transition group-hover:text-[#D4AF37]"
+                fill="currentColor"
+              >
+                <path
+                  d="M16.7 2.1c.6 1.9 2 3.5 3.8 4.2a8 8 0 0 0 1.4.3v3.2a7.7 7.7 0 0 1-4.9-1.7v6.7a5.8 5.8 0 1 1-5.8-5.9c.3 0 .7 0 1 .1v3.3a2.6 2.6 0 1 0 1.8 2.5V2h2.7Z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Línea fina y legal opcional -->
+        <div
+          class="mt-8 border-t border-zinc-900 pt-6 text-center md:text-left"
+        >
+          <p class="text-xs text-white/50">
+            Sitio desarrollado por
+            <a href="https://valentinruiz.netlify.app/" target="_blank">
+              <span class="text-white/70 font-medium">Valentín CodeWorks</span>.
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const header = document.getElementById("main-header");
+      const navToggle = document.getElementById("nav-toggle");
+      const closeNav = document.getElementById("close-nav");
+      const mobileNav = document.getElementById("mobile-nav");
+
+      let menuOpen = false;
+
+      function applyHeaderBg() {
+        if (menuOpen) return; // ⛔ No tocar el header si el menú está abierto
+        if (window.scrollY > 50) {
+          header.classList.add("bg-black/90", "backdrop-blur-sm");
+        } else {
+          header.classList.remove("bg-black/90", "backdrop-blur-sm");
+        }
+      }
+
+      // Listener de scroll (pasivo para rendimiento)
+      window.addEventListener("scroll", applyHeaderBg, { passive: true });
+
+      // Abrir menú
+      navToggle.addEventListener("click", () => {
+        menuOpen = true;
+        mobileNav.classList.remove("hidden");
+        // Bloquea scroll (mejor en <html> para iOS)
+        document.documentElement.classList.add("overflow-hidden");
+        // Asegura header transparente mientras el overlay está activo
+        header.classList.remove("bg-black/90", "backdrop-blur-sm");
+        navToggle.setAttribute("aria-expanded", "true");
+      });
+
+      // Cerrar menú
+      function closeMobileNav() {
+        menuOpen = false;
+        mobileNav.classList.add("hidden");
+        document.documentElement.classList.remove("overflow-hidden");
+        navToggle.setAttribute("aria-expanded", "false");
+        // Reaplica el estado correcto del header según la posición actual
+        applyHeaderBg();
+      }
+
+      closeNav.addEventListener("click", closeMobileNav);
+      document
+        .querySelectorAll("#mobile-nav a")
+        .forEach((a) => a.addEventListener("click", closeMobileNav));
+
+      //carusel
+      (function () {
+        const carousel = document.getElementById("carousel");
+        const track = document.getElementById("track");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+        const dotsWrap = document.getElementById("dots");
+
+        const slides = Array.from(track.children);
+        let slidesPerView = 1;
+        let index = 0; // índice del primer slide visible
+        let maxIndex = 0;
+
+        function calcSlidesPerView() {
+          const w = window.innerWidth;
+          if (w >= 1024) return 3;
+          if (w >= 640) return 2;
+          return 1;
+        }
+
+        function layout() {
+          slidesPerView = calcSlidesPerView();
+          maxIndex = Math.max(0, slides.length - slidesPerView);
+
+          // Ancho de cada slide en %
+          const slideWidthPct = 100 / slidesPerView;
+          slides.forEach((s) => (s.style.width = slideWidthPct + "%"));
+
+          // Clamp índice si cambió slidesPerView
+          if (index > maxIndex) index = maxIndex;
+
+          update();
+          buildDots();
+          // Mostrar flechas en ≥640px
+          if (window.innerWidth >= 640) {
+            prevBtn.classList.remove("hidden");
+            nextBtn.classList.remove("hidden");
+          } else {
+            prevBtn.classList.add("hidden");
+            nextBtn.classList.add("hidden");
+          }
+        }
+
+        function update() {
+          const offset = -(index * (100 / slidesPerView));
+          track.style.transform = `translateX(${offset}%)`;
+          updateDots();
+        }
+
+        function next() {
+          index = index >= maxIndex ? 0 : index + 1;
+          update();
+        }
+
+        function prev() {
+          index = index <= 0 ? maxIndex : index - 1;
+          update();
+        }
+
+        // Dots
+        function buildDots() {
+          dotsWrap.innerHTML = "";
+          const pages = maxIndex + 1; // cantidad de posiciones
+          for (let i = 0; i < pages; i++) {
+            const b = document.createElement("button");
+            b.className =
+              "h-2.5 w-2.5 rounded-full bg-white/20 hover:bg-white/40 transition";
+            b.setAttribute("aria-label", `Ir a grupo ${i + 1}`);
+            b.addEventListener("click", () => {
+              index = i;
+              update();
+            });
+            dotsWrap.appendChild(b);
+          }
+          updateDots();
+        }
+
+        function updateDots() {
+          const dots = Array.from(dotsWrap.children);
+          dots.forEach((d, i) => {
+            d.classList.toggle("bg-white", i === index);
+            d.classList.toggle("bg-white/20", i !== index);
+          });
+        }
+
+        // Swipe táctil
+        let startX = 0,
+          deltaX = 0,
+          isDragging = false;
+        const viewport = track.parentElement;
+
+        viewport.addEventListener(
+          "touchstart",
+          (e) => {
+            startX = e.touches[0].clientX;
+            deltaX = 0;
+            isDragging = true;
+          },
+          { passive: true }
+        );
+
+        viewport.addEventListener(
+          "touchmove",
+          (e) => {
+            if (!isDragging) return;
+            deltaX = e.touches[0].clientX - startX;
+          },
+          { passive: true }
+        );
+
+        viewport.addEventListener("touchend", () => {
+          if (!isDragging) return;
+          const threshold = 40; // px
+          if (deltaX <= -threshold) next();
+          else if (deltaX >= threshold) prev();
+          isDragging = false;
+          deltaX = 0;
+        });
+
+        // Eventos
+        nextBtn.addEventListener("click", next);
+        prevBtn.addEventListener("click", prev);
+        window.addEventListener("resize", layout);
+
+        // Auto-play opcional (comenta si no lo quieres)
+        // setInterval(next, 5000);
+
+        // Init
+        layout();
+      })();
+    </script>
+  </body>
+</html>
