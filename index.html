@@ -22,11 +22,11 @@
       content="El mejor mariachi para tus eventos en Guadalajara y alrededores."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/public/img/IMG_7604.JPG" />
+    <meta property="og:image" content="./public/img/IMG_7604.JPG" />
     <meta property="og:url" content="https://mariachiestoesjalisco.com/" />
 
     <!-- 🔹 Favicon -->
-    <link rel="icon" href="/public/img/favicon-32x32.png" type="image/png" />
+    <link rel="icon" href="./public/img/favicon-32x32.png" type="image/png" />
 
     <!-- 🔹 TailwindCSS CDN (modo simple para prototipo / landing) -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -71,7 +71,7 @@
         <!-- Logo -->
         <a href="index.html" class="flex items-center gap-2">
           <img
-            src="/public/img/logoBLANCO.png"
+            src="./public/img/logoBLANCO.png"
             alt="Logo"
             class="h-12 w-auto object-contain"
           />
@@ -254,7 +254,7 @@
               class="overflow-hidden rounded-2xl border border-white/10 shadow-2xl"
             >
               <img
-                src="/public/img/IMG_7609.JPG"
+                src="./public/img/IMG_7609.JPG"
                 alt="Mariachi Esto Es Jalisco tocando"
                 class="w-full h-auto object-cover hover:scale-[1.03] transition-transform duration-700 ease-out"
               />
@@ -266,11 +266,11 @@
             <p class="text-gold tracking-[0.25em] uppercase text-xs md:text-sm">
               Mariachi Esto Es Jalisco
             </p>
-            <p
+            <!-- <p
               class="text-gold font-semibold uppercase text-sm md:text-base mt-1"
             >
               Que suene Jalisco en tu evento
-            </p>
+            </p> -->
 
             <h3
               class="text-3xl md:text-5xl font-extrabold mt-4 md:mt-6 leading-tight"
@@ -279,8 +279,8 @@
             </h3>
 
             <p class="text-white/80 mt-4 md:mt-6">
-              Preparados para cualquier tipo de evento, en Zapopan, Guadalajara,
-              Tlaquepaque y Tonalá.
+              Preparado para cualquier tipo de evento en Zapopan, Guadalajara,
+              Tlaquepaque, Tonalá, Jalisco y alrededores.
             </p>
             <p class="text-white/70 mt-2">
               Desde trío mariachi, cuarteto, hasta 10 elementos.
@@ -358,16 +358,17 @@
         <div class="grid md:grid-cols-3 lg:grid-cols-3 gap-8">
           <!-- Video 1 -->
           <div class="flex flex-col items-center text-center">
-            <video
-              class="w-full rounded-2xl border border-white/10 shadow-lg mb-4"
-              controls
-            >
-              <source
-                src="/public/videos/IMG_6138_compress.mp4"
-                type="video/mp4"
-              />
-              Tu navegador no soporta videos HTML5.
-            </video>
+            <div class="relative w-full pt-[56.25%]">
+              <iframe
+                class="absolute top-0 left-0 w-full h-full rounded-2xl"
+                src="https://www.youtube.com/embed/OBmispRbSH8?modestbranding=1&rel=0&playsinline=1"
+                title="Video de YouTube"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
             <p class="text-white/80 text-sm leading-relaxed">
               Nuestro servicio es perfecto, ya que ofrecemos planes accesibles,
               nos ajustamos a cualquier ocasión y siempre nos esforzamos por
@@ -377,13 +378,18 @@
 
           <!-- Video 2 -->
           <div class="flex flex-col items-center text-center">
-            <video
-              class="w-full rounded-2xl border border-white/10 shadow-lg mb-4"
-              controls
-            >
-              <source src="/public/videos/2compress.mp4" type="video/mp4" />
-              Tu navegador no soporta videos HTML5.
-            </video>
+            <div class="relative w-full pt-[56.25%]">
+              <iframe
+                class="absolute top-0 left-0 w-full h-full rounded-2xl"
+                src="https://www.youtube.com/embed/maEc4H2d5C0?modestbranding=1&rel=0&playsinline=1"
+                title="Video de YouTube"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+
             <p class="text-white/80 text-sm leading-relaxed">
               Con nosotros vivirás las más destacadas presentaciones de
               mariachi. Estamos disponibles las 24 horas para brindarte una
@@ -393,13 +399,17 @@
 
           <!-- Video 3 -->
           <div class="flex flex-col items-center text-center">
-            <video
-              class="w-full rounded-2xl border border-white/10 shadow-lg mb-4"
-              controls
-            >
-              <source src="/public/videos/3compress.mp4" type="video/mp4" />
-              Tu navegador no soporta videos HTML5.
-            </video>
+            <div class="relative w-full pt-[56.25%]">
+              <iframe
+                class="absolute top-0 left-0 w-full h-full rounded-2xl"
+                src="https://www.youtube.com/embed/4ouh6PLPI1A?modestbranding=1&rel=0&playsinline=1"
+                title="Video de YouTube"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
             <p class="text-white/80 text-sm leading-relaxed">
               Mariachi de excelencia, nos distinguimos por nuestra pasión por la
               música mexicana y garantizamos un ambiente espectacular para tu
@@ -421,7 +431,7 @@
             ¡Que suene Jalisco en tu evento!
           </p>
           <h2 class="text-3xl md:text-5xl font-extrabold mb-4">
-            Mariachi Este Es Jalisco
+            Mariachi Esto Es Jalisco
           </h2>
           <p class="text-gray-700 leading-relaxed">
             Mariachi jalisco, originario de Guadalajara, representa la fusión
@@ -434,7 +444,7 @@
         <!-- Imagen -->
         <div class="order-2">
           <img
-            src="/public/img/IMG_7612.jpg"
+            src="./public/img/IMG_7529.JPG"
             alt="Mariachi Esto Es Jalisco"
             class="rounded-2xl shadow-xl w-full h-auto object-cover"
           />
@@ -462,7 +472,7 @@
           </a>
         </div>
         <img
-          src="/public/img/IMG_7611.JPG"
+          src="./public/img/IMG_7611.JPG"
           alt="Integrantes del mariachi"
           class="rounded-2xl shadow-lg"
         />
@@ -485,8 +495,8 @@
           ti
         </h2>
         <p class="text-white/70 max-w-2xl mx-auto mt-3">
-          Puedes quitar un instrumento e incluir arpa del presupuesto de 5
-          musicos en adelante y tiene costo extra de $200 por tanda
+          A partir de 5 elementos, puedes cambiar un instrumento por arpa con un
+          costo extra de $200 pesos por tanda. Sujeto a disponibilidad.
         </p>
 
         <!-- Cards -->
@@ -786,10 +796,10 @@
 
         <!-- Nota -->
         <p class="text-xs text-white/50 mt-6">
-          *Nuestros precios son estos dentro de la zona metropolitana de
-          Guadalajara y alrededores Nos manejamos por tandas de 50 minutos
-          Servicios en: ♣️Guadalajara ♦️Tonalá ♣️Tlaquepaque ♦️Zapopan ♣️
-          (Servicios fuera de periférico costo adicional)*
+          Estos precios son dentro de la zona metropolitana de Guadalajara y
+          alrededores. Nos manejamos por tandas de 50 minutos. Servicios en:
+          ♣️Guadalajara ♦️Tonalá ♣️Tlaquepaque ♦️Zapopan ♣️ (Servicios fuera de
+          periférico, costo adicional).
         </p>
       </div>
     </section>
@@ -819,42 +829,42 @@
               <!-- Slide -->
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7604.JPG"
+                  src="./public/img/IMG_7604.JPG"
                   alt="Foto 1"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
               </div>
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7605.JPG"
+                  src="./public/img/IMG_7605.JPG"
                   alt="Foto 2"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
               </div>
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7606.JPG"
+                  src="./public/img/IMG_7606.JPG"
                   alt="Foto 3"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
               </div>
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7607.JPG"
+                  src="./public/img/IMG_7607.JPG"
                   alt="Foto 4"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
               </div>
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7608.JPG"
+                  src="./public/img/IMG_7608.JPG"
                   alt="Foto 5"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
               </div>
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7609.JPG"
+                  src="./public/img/IMG_7609.JPG"
                   alt="Foto 6"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
@@ -862,21 +872,21 @@
 
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7610.JPG"
+                  src="./public/img/IMG_7610.JPG"
                   alt="Foto 6"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
               </div>
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7612.JPG"
+                  src="./public/img/IMG_7612.JPG"
                   alt="Foto 6"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
               </div>
               <div class="relative shrink-0">
                 <img
-                  src="/public/img/IMG_7613.JPG"
+                  src="./public/img/IMG_7613.JPG"
                   alt="Foto 6"
                   class="w-full h-64 md:h-72 lg:h-80 object-cover rounded-xl"
                 />
@@ -997,9 +1007,6 @@
         >
           MARIACHI ESTO ES JALISCO
         </h1>
-        <p class="text-sm md:text-base mt-2 font-semibold tracking-wide">
-          Que suene Jalisco en tu evento.
-        </p>
       </div>
     </section>
 
@@ -1149,7 +1156,7 @@
             <!-- Reemplaza src por tu logo (SVG/PNG). Ajusta alto si lo necesitas -->
             <a href="/" class="inline-flex items-center">
               <img
-                src="/public/img/logoDORADO.png"
+                src="./public/img/logoDORADO.png"
                 alt="Mariachi Esto Es Jalisco"
                 class="h-[7.6rem] md:h-[6rem] w-auto"
               />
